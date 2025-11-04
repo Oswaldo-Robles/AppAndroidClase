@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Freyja</string>
+
+    <string name="frase">Vine , ví y vencí</string>
+    <string name="autor">Julio César</string>
+    <string name="saludo">Hola</string>
+    <string name="empezar">Empezar</string>
+    <string name="derechos">Todos los derechos reservados</string>
+    <string name="logo">logo de la empresa</string>
+    <string name="title_activity_empezar">EmpezarActivity</string>
+    <string name="foto_empezar">Mujer joven comprando en el supermercado</string>
+    <string name="texto_empezar">¡Bienvenido a Freya! Tu nueva forma fácil, rápida y segura de comprar productos comestibles desde tu celular. Descubre variedad, promociones exclusivas y recibe todo en la puerta de tu casa. ¡Empieza a disfrutar hoy mismo!</string>
+    <string name="title_activity_terminos">Términos y condiciones</string>
+    <string name="title_activity_inicio">Inicio</string>
+    <string name="texto_terminos">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque eos illo molestias reprehenderit sed? Assumenda blanditiis doloremque eaque harum hic incidunt, ipsa labore, laudantium quas quasi sit vitae. Architecto, at beatae, eaque earum eos ex exercitationem inventore ipsam laborum, quam repellat similique sit temporibus. Ab aspernatur deserunt ea illum voluptate.
+        \n\n
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam fugit nemo nostrum obcaecati officiis, rem repellat tempora tenetur ullam. Alias, animi assumenda, culpa debitis, deleniti dolores dolorum ducimus eligendi fuga fugiat magni molestias odio officiis possimus ratione similique sit tenetur ut vel voluptatum. Eligendi laboriosam laborum libero officia quo repellat.
+        \n\n
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto debitis et explicabo in ipsam nesciunt? Amet cupiditate, deleniti eos fugit necessitatibus nesciunt nihil officia placeat soluta. Dicta, eaque itaque odit pariatur repellat reprehenderit rerum! Ab consequuntur, dicta earum, enim esse facere fugiat harum in iusto molestiae nihil non porro ut.
+        \n\n
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto consequuntur facere iure nulla quod ratione, repellendus suscipit? Atque in itaque iusto laborum nisi provident quod, repudiandae sapiente? Architecto culpa inventore ipsam ipsum repellendus similique vitae? A ab animi at blanditiis earum, eveniet exercitationem nam, non officiis quia quibusdam voluptas voluptatum!
+        \n\n
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid architecto enim, eveniet fuga harum illo iusto mollitia numquam obcaecati praesentium quae reprehenderit repudiandae sed similique sint unde voluptates. Ab, adipisci aperiam aspernatur dicta dolorum illo possimus soluta velit? Enim error laudantium porro? Aliquid, delectus dolores ea minus quaerat quidem ullam.
+    </string>
+    <string name="cerrar">Cerrar</string>
+    <string name="title_activity_proveedores">Proveedores</string>
+    <string name="title_activity_empleados">Empleados</string>
+    <string name="title_activity_tienda">Tienda</string>
+    <string name="title_activity_directores">Directores</string>
+    <string name="title_activity_clientes">Clientes</string>
+    <string name="title_activity_productos">ProductosActivity</string>
+    <string name="title_activity_producto">ProductoActivity</string>
+    <string name="title_activity_intro2">IntroActivity2</string>
+
+    <!-- String del activity login-->
+    <string name="title_activity_login">Iniciar sesión</string>
+    <string name="login_identifier">Correo o teléfono</string>
+    <string name="login_identifier_example">ejemplo@correo.com</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_password_example">*********</string>
+    <string name="title_activity_perfil">PerfilActivity</string>
+    <string name="title_activity_producto_detalle">ProductoDetalleActivity</string>
+
+
+</resources>
